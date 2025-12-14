@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+}
+
+/* Auth Styles */
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fafafa;
+}
+
+.auth-container {
+    background: white;
+    padding: 2rem;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.auth-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #262626;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #262626;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #a8a8a8;
+}
+
+button {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0081d6;
+}
+
+button:disabled {
+    background-color: #b2dffc;
+    cursor: not-allowed;
+}
+
+.switch-btn {
+    background: none;
+    color: #0095f6;
+    padding: 0;
+    width: auto;
+}
+
+/* Post Styles */
+.post-card {
+    background: white;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.post-header {
+    padding: 1rem;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 0.75rem;
+}
+
+.username {
+    font-weight: 600;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.post-actions {
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.post-actions button {
+    background: none;
+    border: none;
+    padding: 0;
+    width: auto;
+    font-size: 1.2rem;
+}
+
+.post-caption {
+    padding: 1rem;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.comments-section {
+    padding: 1rem;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.comment {
+    margin-bottom: 0.5rem;
+}
+
+.comment-form {
+    padding: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.comment-form input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+}
+
+.comment-form button {
+    width: auto;
+    background: none;
+    color: #0095f6;
+}
+
+/* Profile Styles */
+.profile {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.profile-header {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.profile-info h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 2rem;
+    margin: 1rem 0;
+}
+
+.follow-btn {
+    width: auto;
+    padding: 0.5rem 2rem;
+}
+
+.profile-posts h3 {
+    margin-bottom: 1rem;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-content {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #262626;
+    font-weight: 600;
+}
+
+.logout-btn {
+    background: none;
+    color: #262626;
+    width: auto;
+}
